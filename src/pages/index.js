@@ -1,3 +1,4 @@
+import Head from 'next/head';
 import Link from 'next/link';
 import { themeMaterial } from 'ag-grid-community';
 import { colorSchemeLightCold } from 'ag-grid-community';
@@ -245,6 +246,9 @@ export default function Home() {
 
   return (
     <>
+      <Head>
+        <title>AG Grid JSON Rules Demo</title>
+      </Head>
       <IntroModal />
       <nav className="navbar navbar-expand-lg navbar-dark bg-dark" style={{ height: '50px' }}>
         <div className="container-fluid">
